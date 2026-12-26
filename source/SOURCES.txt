@@ -17,6 +17,9 @@ garlic.elf                                  https://github.com/earthonion/garlic
 ps5upload.elf                               https://github.com/phantomptr/ps5upload  release v14.0.2
 ps5medic.elf                                https://github.com/strongt1me/ps5-medic-ui-tool  release v0.7.1
 pldmgr.elf                                  https://github.com/itsPLK/ps5-payload-manager  release v0.6.6, patched by ElNino for 14.40 in one place (their commit 6047542)
+getapp.elf (the Jobee'sLair row)           ours, GPL-3.0: service/getapp.c in source\jobees-jailbreak-source.zip. Built with the same curl 8.18.0,
+                                            OpenSSL 3.5.2, zlib 1.3.2, zstd 1.5.6 and libpsl 0.21.5 Jobee'sLair's engine uses (ps5-react's
+                                            pinned network-ports v0.40.2), linked in unchanged. Their licences: source\getapp-licenses.
 PS5 payload SDK                             https://github.com/ps5-payload-dev/sdk  dfcd88c
 python\                                     https://www.python.org  3.12.10 embeddable package, unchanged, python\LICENSE.txt
 Lettering                                   drawn from Big Shoulders Display, SIL Open Font License (OFL-BigShoulders.txt)
