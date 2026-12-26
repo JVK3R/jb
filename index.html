@@ -24,6 +24,6 @@ a{outline:0;cursor:pointer}.b{font-weight:700;fill:#fff}#fw{font-size:32px;font-
 <script>
 var m=/PlayStation 5\/(\d+)\.(\d+)/.exec(navigator.userAgent),e=document.getElementById('fw'),s=document.getElementById('start');
 function no(t){e.textContent=t;e.setAttribute('class','no');s.setAttribute('class','start off');s.removeAttribute('href')}
-function ready(){if(!m)return no('This is not a PS5. Open this page on the console.');var v=m[1]+'.'+m[2];if(v==='14.40')e.textContent='System software 14.40. Ready.';else no('System software '+v+'. Only 14.40 is tested here.');s.focus()}
+function ready(){if(!m)return no('This is not a PS5. Open this page on the console.');var v=m[1]+'.'+m[2];if(v==='14.40')e.textContent='System software 14.40. Ready.';else if(/^14\.(00|10|20|22|23|42)$/.test(v))e.textContent='System software '+v+'. Supported, not tested by us.';else no('System software '+v+'. This is for 14.00 to 14.42.');s.focus()}
 ready();
 </script></body></html>

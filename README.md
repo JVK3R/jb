@@ -1,7 +1,11 @@
-# Jobee's PS5 jailbreak, for system software 14.40
+# Jobee's PS5 jailbreak, for system software 14.00 to 14.42
 
-This is the page at https://jb.jobees.org. It jailbreaks a PS5 on 14.40 and puts a tile on the home screen, so every
+This is the page at https://jb.jobees.org. It jailbreaks a PS5 on 14.00, 14.10, 14.20, 14.22, 14.23,
+14.40 or 14.42 and puts a tile on the home screen, so every
 jailbreak after the first one needs no PC and no page.
+
+**Tested by us:** 14.40, on one PS5 Pro. The other versions use ElNino's and kstuff's own support for them and are not
+tested by us yet. Our expired-license patch is 14.40 only.
 
 ## First time
 
