@@ -1,0 +1,22 @@
+Everything here is free software under the GNU General Public License version 3 (GPL-3.0.txt) unless it says otherwise.
+
+app\ (start.py, server.py, pages, jobees.elf)   ours, GPL-3.0. Source and build: source\jobees-jailbreak-source.zip (python build.py)
+app\elnino                                  https://github.com/BreadJS/elnino  commit d4d069d (24 December 2026) plus pull request #54 (commit 0219c32 by gringoestrangeiro, from ElAborto: stability fixes in src/core.js, src/native/boot.fast.js, src/webkit/fontranges-entry.js), GPL-3.0, with these changes in src/main.js:
+                                            no time stamps in file names, where it goes when it is done, and three lines of text. elfldr.elf is ElNino's build, patched by them for 14.40 (their commit 6047542:
+                                            three places, 14.40 uses the kernel offsets of 14.23). Its source: https://github.com/ps5-payload-dev/elfldr
+kstuff.elf                                  source\kstuff-source.zip: https://github.com/Fenix46/kstuff-ng-14.23  commit bab8b0e plus kstuff-changes.patch (0.1.4's faster
+                                            fake-package step by eymenhuda, mja00's 14.40 expiry patch, upstream 2d1ecd9's watchdog fix, our two trophy patches)
+                                            its modules: BearSSL 7bea48e (MIT), isa-l_crypto e9560ce (BSD-3-Clause)
+                                            make KSTUFF_DIAG_SKIP_SHELLCORE=0 KSTUFF_FPKG_P2=1 KSTUFF_FSELF_P3=1
+ftpsrv.elf                                  https://github.com/ps5-payload-dev/ftpsrv   3d0cc86, unchanged, built with the SDK below
+klogsrv.elf                                 https://github.com/ps5-payload-dev/klogsrv  c1b64bd, unchanged, built with the SDK below
+shadowmountplus.elf                         https://github.com/drakmor/ShadowMountPlus  release 1.7beta14a
+nanodns.elf                                 https://github.com/drakmor/nanoDNS  release 0.4a
+webfiles.elf                                https://github.com/owendswang/ps5-web-file-manager  release v1.18
+garlic.elf                                  https://github.com/earthonion/garlic-savemgr  release v2.0.8-sdk-src
+ps5upload.elf                               https://github.com/phantomptr/ps5upload  release v14.0.2
+ps5medic.elf                                https://github.com/strongt1me/ps5-medic-ui-tool  release v0.7.1
+pldmgr.elf                                  https://github.com/itsPLK/ps5-payload-manager  release v0.6.6, patched by ElNino for 14.40 in one place (their commit 6047542)
+PS5 payload SDK                             https://github.com/ps5-payload-dev/sdk  dfcd88c
+python\                                     https://www.python.org  3.12.10 embeddable package, unchanged, python\LICENSE.txt
+Lettering                                   drawn from Big Shoulders Display, SIL Open Font License (OFL-BigShoulders.txt)

@@ -1,0 +1,26 @@
+# Jobee's PS5 jailbreak, for system software 14.40
+
+This is the page at https://jb.jobees.org. It jailbreaks a PS5 on 14.40 and puts a tile on the home screen, so every
+jailbreak after the first one needs no PC and no page.
+
+## First time
+
+1. On the PS5: Settings > Network > Set Up Internet Connection > your connection > Advanced Settings. Set Primary DNS to
+   `45.56.67.85` and leave Secondary DNS empty. (That is the community DNS ElNino's guide uses. It only gets the User's
+   Guide to open a page.)
+2. Settings > User's Guide. In the page that opens, go to `https://jb.jobees.org` and press Start.
+3. Wait. It can take a few tries: when it says it stopped, restart the PS5 and open the User's Guide again.
+4. When it is in, kstuff, ShadowMount+ and an FTP server go in by themselves, and the "Jobee's Jailbreak" tile appears
+   on the home screen.
+
+## After that
+
+Restart the PS5, open the tile, wait. No PC, no DNS, no page.
+
+## What is in it
+
+Everything here is free software under the GPL-3.0 unless `SOURCES.txt` says otherwise. The exploit is
+[ElNino](https://github.com/BreadJS/elnino) with its stability fixes; kstuff is Fenix46's with our patches; the rest is
+listed, with every version and change, in `SOURCES.txt`. The sources are in `source/`.
+
+Made by JVK3R. Questions and problems: [Discord](https://discord.gg/w5dtAMBVgZ).
