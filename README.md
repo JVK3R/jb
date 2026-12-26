@@ -9,17 +9,18 @@ tested by us yet. Our expired-license patch is 14.40 only.
 
 ## First time
 
-1. On the PS5: Settings > Network > Set Up Internet Connection > your connection > Advanced Settings. Set Primary DNS to
-   `45.56.67.85` and leave Secondary DNS empty. (That is the community DNS ElNino's guide uses. It only gets the User's
-   Guide to open a page.)
-2. Settings > User's Guide. In the page that opens, go to `https://jb.jobees.org` and press Start.
+1. On the PS5: Settings > Network > Settings > Set Up Internet Connection > your connection > Advanced Settings.
+   DNS Settings: Manual. Primary DNS `198.50.250.196`, Secondary DNS empty. (Our DNS: it opens this page from the User's
+   Guide and refuses every Sony name, so the console can not update while it is set.)
+2. Settings > User's Guide. It opens this page. Press Start.
 3. Wait. It can take a few tries: when it says it stopped, restart the PS5 and open the User's Guide again.
 4. When it is in, kstuff, ShadowMount+ and an FTP server go in by themselves, and the "Jobee's Jailbreak" tile appears
    on the home screen.
 
 ## After that
 
-Restart the PS5, open the tile, wait. No PC, no DNS, no page.
+Restart the PS5, open the tile, wait. No PC, no DNS, no page. You can set the DNS back to automatic, or keep
+ours to keep Sony away.
 
 ## What is in it
 
