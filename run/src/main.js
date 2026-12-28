@@ -98,7 +98,7 @@ async function main() {
     return;
   }
 
-  logger.info(`Detected PS5 firmware ${FW_VERSION} — supported.`);
+  logger.info(`Detected PS5 firmware ${FW_VERSION}, supported.`);
 
   await load_script(`src/firmware/offsets/${FW_VERSION}.js`);
   if (typeof OFFSETS === 'undefined' || OFFSETS.firmware !== FW_VERSION) {
@@ -186,7 +186,7 @@ function show_success() {
   try {
     const el = document.getElementById('success-banner');
     if (el) {
-      el.textContent = 'Jailbroken. The next page opens by itself.';
+      el.textContent = 'Jailbroken. kstuff goes in next: wait for the notification.';
       el.hidden = false;
     }
     set_status('Jailbroken');
