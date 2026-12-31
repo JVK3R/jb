@@ -22,6 +22,14 @@ tested by us yet. Our expired-license patch is 14.40 only.
 Restart the PS5, open the tile, wait. No PC, no DNS, no page. You can set the DNS back to automatic, or keep
 ours to keep Sony away.
 
+## Do not use rest mode while jailbroken
+
+On 14.xx, waking from rest mode can crash a jailbroken PS5, and the next start can then ask for a storage repair. This is
+a known problem with kstuff on these versions and no release of it fixes it fully yet. Close your game and turn the PS5
+off instead (also turn off automatic rest mode under Settings > System > Power Saving), and keep a backup of your saves
+on a USB drive. If the PS5 is stuck at "Please wait" when it starts, use Safe Mode > Clear Cache and Rebuild Database >
+Clear System Software Cache.
+
 ## What is in it
 
 Everything here is free software under the GPL-3.0 unless `SOURCES.txt` says otherwise. The exploit is
